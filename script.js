@@ -1,41 +1,43 @@
 
+
 const tracks = [
   {
     title: "greedy",
     artist: "Tate McRae",
-    file: "music/greedy.mp3"
+    file: "music/Tate McRae - greedy (Official Video).mp3"
   },
   {
     title: "Everybody Dies In Their Nightmares",
     artist: "XXXTENTACION",
-    file: "music/everybody-dies-in-their-nightmares.mp3"
+    file: "music/xxxtentacion-everybody-dies-in-their-nightmare-feat-shiloh-dynasty.mp3"
   },
   {
     title: "Jocelyn Flores",
     artist: "XXXTENTACION",
-    file: "music/jocelyn-flores.mp3"
+    file: "music/xxxtentacion-jocelyn-flores-audio.mp3"
   },
   {
     title: "No Surprises (Instrumental)",
     artist: "Radiohead",
-    file: "music/no-surprises-instrumental.mp3"
+    file: "music/Radiohead - No surprises - Instrumental.mp3"
   },
   {
     title: "changes",
     artist: "XXXTENTACION",
-    file: "music/changes.mp3"
+    file: "music/XXXTENTACION - changes.mp3"
   },
   {
     title: "MOONLIGHT",
     artist: "XXXTENTACION",
-    file: "music/moonlight.mp3"
+    file: "music/xxxtentacion - MOONLIGHT.mp3"
   },
   {
     title: "Just Keep Watching",
     artist: "Tate McRae",
-    file: "music/just-keep-watching.mp3"
+    file: "music/SpotiDown.App - Just Keep Watching _From F1_ The Movie_ - Tate McRae.mp3"
   }
 ];
+
 
 const audio = document.getElementById("audio");
 const $ = (id) => document.getElementById(id);
