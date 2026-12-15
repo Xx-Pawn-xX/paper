@@ -1,0 +1,10 @@
+
+{
+  "name": "Paper Music",
+  "short_name": "Paper",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f1f5",
+  "theme_color": "#f2f1f5",
+  "icons": []
+}
