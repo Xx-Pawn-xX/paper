@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2f1f5">
+  <meta name="description" content="PAPER — your personal music library.">
+
+  <title>Paper</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+  <main class="app-shell">
+
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark">p.</div>
+        <div>
+          <div class="brand-name">paper</div>
+          <div class="brand-subtitle">YOUR MUSIC, IN ONE PLACE</div>
+        </div>
+      </div>
+
+      <div class="top-pill">
+        <span class="live-dot"></span>
+        YOUR LIBRARY
+      </div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">PERSONAL COLLECTION</p>
+        <h1>Made for<br><span>your moments.</span></h1>
+        <p class="welcome-copy">
+          Seven tracks. One little corner of the world.
+        </p>
+      </div>
+
+      <div class="welcome-orb">♫</div>
+    </section>
+
+    <section class="player-card">
+
+      <div class="player-heading">
+        <div>
+          <p class="eyebrow">NOW PLAYING</p>
+          <h2 id="now-label">Choose a track</h2>
+        </div>
+
+        <button
+          class="icon-button favorite-button"
+          id="favorite-button"
+          aria-label="Favorite track">
+          ♡
+        </button>
+      </div>
+
+      <div class="artwork-wrap">
+        <div class="artwork" id="artwork">
+          <div class="art-glow"></div>
+          <div class="art-letter">p.</div>
+          <div class="art-caption">
+            PAPER<br>SESSIONS
+          </div>
+        </div>
+      </div>
+
+      <div class="track-meta">
+        <div class="track-text">
+          <h3 id="track-title">Nothing playing</h3>
+          <p id="track-artist">Pick something from your library</p>
+        </div>
+
+        <span class="track-index" id="track-index">— / 07</span>
+      </div>
+
+      <div class="timeline">
+        <input
+          id="seek"
+          class="seek"
+          type="range"
+          min="0"
+          max="1000"
+          value="0"
+          aria-label="Seek through song">
+
+        <div class="time-row">
+          <span id="current-time">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+      </div>
+
+      <div class="controls">
+
+        <button
+          class="mode-button"
+          id="repeat-button"
+          aria-label="Repeat mode: off">
+          ↻
+          <small id="repeat-label">OFF</small>
+        </button>
+
+        <button
+          class="transport-button"
+          id="previous-button"
+          aria-label="Previous song">
+          |‹
+        </button>
+
+        <button
+          class="play-button"
+          id="play-button"
+          aria-label="Play">
+          <span id="play-symbol">▶</span>
+        </button>
+
+        <button
+          class="transport-button"
+          id="next-button"
+          aria-label="Next song">
+          ›|
+        </button>
+
+        <button
+          class="mode-button"
+          id="forward-button"
+          aria-label="Forward 10 seconds">
+          +10
+          <small>SEC</small>
+        </button>
+
+      </div>
+
+      <div class="secondary-controls">
+        <button class="text-control" id="backward-button">
+          −10 sec
+        </button>
+
+        <span class="playing-status" id="playing-status">
+          READY WHEN YOU ARE
+        </span>
+
+        <button class="text-control" id="shuffle-button">
+          Shuffle <span id="shuffle-state">Off</span>
+        </button>
+      </div>
+
+    </section>
+
+    <section class="library-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Your library</h2>
+        </div>
+
+        <span class="count-pill">07 TRACKS</span>
+      </div>
+
+      <div class="track-list" id="track-list"></div>
+
+    </section>
+
+    <footer class="footer">
+      <span class="footer-mark">p.</span>
+      <span>PAPER · A PERSONAL MUSIC LIBRARY</span>
+    </footer>
+
+  </main>
+
+  <audio id="audio" preload="metadata" playsinline></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
